@@ -1,0 +1,94 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: wheat; /* Màu nền cam nhạt */
+}
+
+.chat-container {
+    width: 350px;
+    height: 600px;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+header {
+    background-color: #42A5F5;
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+    font-size: 1.2em;
+}
+
+.message-area {
+    flex-grow: 1;
+    padding: 10px;
+    overflow-y: auto;
+    background-color: #E3F2FD; /* Nền khu vực tin nhắn */
+}
+
+.message {
+    padding: 8px 12px;
+    margin-bottom: 8px;
+    max-width: 80%;
+    border-radius: 15px;
+    line-height: 1.4;
+    word-wrap: break-word;
+}
+
+.sent {
+    background-color: #03A9F4; /* Xanh dương */
+    color: white;
+    margin-left: auto; /* Căn phải */
+    border-bottom-right-radius: 4px; /* Góc dưới phải vuông */
+}
+
+.received {
+    background-color: #FFFFFF; /* Trắng */
+    color: #333;
+    margin-right: auto; /* Căn trái */
+    border: 1px solid #E0E0E0;
+    border-bottom-left-radius: 4px; /* Góc dưới trái vuông */
+}
+
+#message-form {
+    display: flex;
+    padding: 10px;
+    border-top: 1px solid #E0E0E0;
+}
+
+#message-input {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #B0B0B0;
+    border-radius: 20px;
+    margin-right: 10px;
+    font-size: 1em;
+}
+
+#message-form button {
+    background-color: #4CAF50; /* Nút Send */
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+#message-form button:hover {
+    background-color: #43a047;
+}
+.time {
+    font-size: 0.75em;
+    color: #555;
+    margin-top: 3px;
+    text-align: right;
+}
